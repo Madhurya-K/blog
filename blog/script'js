@@ -1,0 +1,15 @@
+document.querySelectorAll('.read-btn').forEach((button, index) => {
+  button.addEventListener('click', () => {
+    const article = button.closest('.article');
+    article.querySelector('.more-content').classList.remove('hidden');
+    button.classList.add('hidden');
+  });
+});
+
+document.querySelectorAll('.back-btn').forEach(button => {
+  button.addEventListener('click', () => {
+    const article = button.closest('.article');
+    article.querySelector('.more-content').classList.add('hidden');
+    article.querySelector('.read-btn').classList.remove('hidden');
+  });
+});

@@ -1,0 +1,165 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #ddc515;
+  color: #333;
+}
+
+header {
+  background-color: #1c0080;
+  color: white;
+  text-align: center;
+  padding: 2em 0;
+}
+
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.article {
+  background: white;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.article h2 {
+  margin-top: 0;
+}
+
+.read-btn, .back-btn {
+  background-color: #008080;
+  color: white;
+  border: none;
+  text-align: center;
+  padding: 10px 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.read-btn:hover, .back-btn:hover {
+  background-color: #006666;
+}
+
+.more-content {
+  margin-top: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ===========================
+   Responsive Design
+   =========================== */
+
+/* For tablets and smaller screens */
+@media (max-width: 768px) {
+  header {
+    padding: 1.5em 1em;
+  }
+
+  header h1 {
+    font-size: 1.8em;
+  }
+
+  header p {
+    font-size: 1.1em;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  .article {
+    padding: 15px;
+  }
+
+  .read-btn, .back-btn {
+    width: 100%;
+    font-size: 1em;
+  }
+}
+
+
+/* Make articles display side-by-side on wider screens */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px; /* You can increase or adjust */
+}
+
+/* Adjust individual article box for horizontal layout */
+.article {
+  flex: 0 0 300px; /* Fixed width per article */
+  margin: 10px;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.article {
+ 
+  max-width: 350px;
+  min-width: 250px;
+}
+
+
+
+
+
+/* For phones and small devices */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.4em;
+  }
+
+  header p {
+    font-size: 1em;
+  }
+
+  .article h2 {
+    font-size: 1.2em;
+  }
+
+  .article {
+    padding: 12px;
+  }
+
+  .read-btn, .back-btn {
+    font-size: 0.95em;
+    padding: 10px;
+  }
+}
+
+
+
+footer {
+  background-color: #008080;
+  color: white;
+  text-align: center;
+  padding: 1em 0;
+  margin-top: 240px;
+}
+
+footer a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #ffcc00;
+}
